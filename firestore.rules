@@ -70,6 +70,7 @@ service cloud.firestore {
     match /traffic/{id} { allow read, write: if false; }
     match /trafficVisitors/{id} { allow read, write: if false; }
     match /aiFlags/{id} { allow read, write: if false; }
+    match /mcpTokens/{id} { allow read, write: if false; }
 
     // Everything else is closed.
     match /{document=**} {

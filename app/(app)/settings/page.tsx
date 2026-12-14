@@ -17,6 +17,7 @@ import { hasPasswordProvider, addPasswordToAccount } from "@/lib/firebase-auth"
 import { E2eeSettingsCard } from "@/components/e2ee-settings-card"
 import { MfaSettingsCard } from "@/components/mfa"
 import { AiUsageCard } from "@/components/ai-usage"
+import { McpCard } from "@/components/mcp-card"
 import { InstallAppCard } from "@/components/install-app-card"
 import { updateUser } from "@/lib/firebase-db"
 import { uploadAvatar, deleteAvatarByUrl } from "@/lib/firebase-storage"
@@ -355,6 +356,7 @@ function SettingsForm({ user }: { user: User | null }) {
           <E2eeSettingsCard />
           <MfaSettingsCard />
           <AiUsageCard />
+          <McpCard />
         </section>
 
         <section id="preferences" className="scroll-mt-8 space-y-4">
